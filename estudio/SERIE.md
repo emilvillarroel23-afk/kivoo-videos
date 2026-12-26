@@ -17,7 +17,7 @@
 6. Se entiende sin haber visto los anteriores. Para todos los públicos.
 
 **Temporada 1**
-1. *El interruptor:* "En mi pueblo está prohibido tocar este interruptor". Kivoo apaga el Sol y alguien roba el interruptor. Dato: la luz tarda unos 8 minutos. Reloj: 06:56.
+1. *El interruptor:* "En mi pueblo está prohibido tocar este interruptor". Kivoo apaga el Sol y alguien roba el interruptor. Dato: la luz tarda unos 8 minutos. Reloj final: 06:57.
 2. *Todos sospechosos:* "En mi pueblo todos tienen una coartada… menos uno". Interrogatorio absurdo a los vecinos.
 3. *A oscuras:* "En mi pueblo ya no existe el día". Se acaba el tiempo y Kivoo es la única luz.
 4. *Fus:* "En mi pueblo vive alguien que nadie nombra". Fue la bombilla más brillante hasta que se quemó.
@@ -26,5 +26,9 @@
 7. *Encendidos:* "En mi pueblo la Luna guarda un secreto". Despierta a Kivoo; Fus vuelve a brillar.
 8. *Otro cartel:* "En mi pueblo ha aparecido otro interruptor". Final abierto.
 
+**Tono (pedido por el dueño del canal):** MUY LOCO. Humor absurdo, un disparate cada 2-3 s, efectos en pantalla (¡BOING!, ¡PLOF!), personajes que vuelven. **Voz aguda:** ya está puesta en `voz.py` (tono 1.28); no bajarla. Para pedir que sigan, decir "¡Dale a seguir!" ("sígueme" se entiende mal).
+
+**Personajes extra:** la abuela (vive en Marte desde la última vez), la vaca DJ (huyó del país con su maleta), el alcalde (se desmaya por todo). Funciones en `e01/escenas.js`.
+
 **Continuidad (apuntar tras publicar cada episodio)**
-- Ep. 1 hecho (`serie1_ep01_el_interruptor.mp4`, carpeta `e01`): huella quemada junto al poste, silueta con sombrero.
+- Ep. 1 hecho (`serie1_ep01_el_interruptor.mp4`, carpeta `e01`): Kivoo toca el interruptor con el pompis; el ladrón deja una huella quemada y medio bocadillo, y tiene hambre. Reloj final: 06:57.

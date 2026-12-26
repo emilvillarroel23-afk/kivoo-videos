@@ -3,9 +3,9 @@ import sherpa_onnx,glob,wave,json,sys,os,numpy as np
 V=os.environ.get('KIVOO_VOZ',os.path.join(os.path.dirname(os.path.abspath(__file__)),'voz_modelo'))
 G=json.load(open(sys.argv[1]));O=sys.argv[2];d=glob.glob(V+"/*")[0];m=glob.glob(d+"/*.onnx")[0]
 t=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=m,tokens=d+"/tokens.txt",data_dir=d+"/espeak-ng-data"),num_threads=4)))
-sr=44100;P=1.10;out=[np.zeros(int(.12*sr))];T=.12;L=[]
+sr=44100;P=1.28;out=[np.zeros(int(.12*sr))];T=.12;L=[]
 for e in G:
-    a=t.generate(e.get("voz",e["t"]),speed=e.get("v",.98));y=np.array(a.samples);on=np.where(abs(y)>.02*abs(y).max())[0];y=y[max(0,on[0]-300):on[-1]+900]
+    a=t.generate(e.get("voz",e["t"]),speed=e.get("v",.98)*.9);y=np.array(a.samples);on=np.where(abs(y)>.02*abs(y).max())[0];y=y[max(0,on[0]-300):on[-1]+900]
     n=int(len(y)/a.sample_rate/P*sr);y=np.interp(np.linspace(0,len(y)-1,n),np.arange(len(y)),y);y=y/np.sqrt((y**2).mean())*.14
     L.append({"s":e["s"],"t":e["t"],"a":round(T,3),"b":round(T+n/sr,3)});g=e.get("p",.18);out+=[y,np.zeros(int(g*sr))];T+=n/sr+g
 v=np.concatenate(out+[np.zeros(int(.5*sr))]);T=len(v)/sr
