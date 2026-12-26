@@ -1,0 +1,8 @@
+ve/
+voz_modelo/
+f/
+*.wav
+*.npy
+t[0-9]*.jpg
+sheet.png
+__pycache__/
