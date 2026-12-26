@@ -9,7 +9,7 @@
 - **Estilo de animación para los videos nuevos (lo pidió el 2026-12-26 con una referencia; copiar solo el estilo, nada más):** ilustración semirrealista en `ilus.js`, ejemplo `r02`. Sin bordes negros, luces y sombras suaves, plumas y pelo a trazos, fondos desenfocados, primerísimos planos con reflejos, sombras largas, cámara que se acerca despacio y subtítulos en etiqueta blanca, con lo importante en rojo. Kivoo es `kiv()` y no debe quedar tapado por la etiqueta. Hoja de prueba: `./ver.sh DIR`. Exportar con `-crf 26 -maxrate 7M -bufsize 14M`.
 - **Tu cuñado en lugar del experto del flotador (lo pidió el 2026-12-26):** en los videos nuevos, el listillo que se equivoca es `cunado()`, con el rótulo "TU CUÑADO". No volver a usar al del flotador.
 - **Voz elegida por el usuario: la 1** de `voces.json` (`{"modelo":"voces/kokoro-multi-lang-v1_0","motor":"kokoro","sid":29,"tono":1,"vel":1.22}`). Usarla en todos los videos nuevos, en lugar de `voz_grave`.
-- **"En mi pueblo…" vuelve, siempre con la animación antigua** (`kivoo.js`, bordes negros, subtítulos grandes; ejemplo `p02`): lo pidió el 2026-12-26. Un solo episodio por historia, absurdo, con el alcalde que se desmaya y tu cuñado, y final abierto para que entren al perfil. Los demás videos, con la animación nueva (`ilus.js`). El episodio viejo del interruptor sigue sin publicarse.
+- **"En mi pueblo…", siempre con la animación antigua** (`kivoo.js`, bordes negros, subtítulos grandes; ejemplo `p03`): lo pidió el 2026-12-26. Historias tranquilas y tiernas de pueblo, no tan locas: sale el alcalde, que NO se desmaya, y SIN cuñado. Un problema pequeño, varios intentos, un final bonito y un detalle misterioso abierto. Un solo episodio por historia. Los demás videos, con la animación nueva (`ilus.js`). No publicar el interruptor ni la gallina (`p02`).
 - **Kivoo** presenta: sale siempre y lo dice todo, moviendo la boca. Subtítulos grandes siempre.
 - Voz grave: `voz.json` con `{"modelo":"voz_grave","tono":0.94,"vel":1.2}`. Comprobarla transcribiéndola.
 - Gancho desde el primer fotograma, 22-32 s, y una última pregunta sin responder para que comenten.
@@ -22,9 +22,10 @@
 **Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
+- PENDIENTE para la noche del 26 al 27: rehacer la sartén (`c04`) y los dedos (`c05`) con la animación nueva, la voz 1 y tu cuñado, y sustituir los MP4 conservando el nombre. Si no da tiempo a uno, se publica como está.
 - `curiosidades_04_la_sarten.mp4` (`c04`), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu sartén arde y echarle agua es un ERROR 🔥 ¿Qué harías tú? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo"
 - `curiosidades_05_los_dedos.mp4` (`c05`), revisado, para el 2026-12-27 a las 19:23 de España. Descripción: "Tus dedos NO se arrugan porque se llenen de agua 🖐️💧 ¿Lo sabías? 👇 #curiosidades #sabiasque #cuerpohumano #datoscuriosos #kivoo"
-- `pueblo_02_la_gallina.mp4` (`p02`), revisado, para el 2026-12-28 a las 14:23 de España. Descripción: "En mi pueblo hay una gallina de piedra que cada noche da un paso 🐔🗿 ¿Qué habrá en el huevo? 👇 #enmipueblo #humor #animacion #historias #kivoo"
+- `pueblo_03_el_alcalde.mp4` (`p03`), revisado, para el 2026-12-28 a las 14:23 de España. Descripción: "En mi pueblo todos cumplen años… menos el alcalde 🎂🕯️ ¿Quién vive en la torre? 👇 #enmipueblo #historias #animacion #cuentos #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-28 a las 19:23 de España. Descripción: "Historia real: Australia mandó soldados contra unos pájaros… y ganaron los pájaros 🪶 ¿Tú habrías ganado? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida.
 
 Funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
