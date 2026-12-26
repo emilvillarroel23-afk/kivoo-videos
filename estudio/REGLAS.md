@@ -22,13 +22,12 @@
 **Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
-- PENDIENTE para la noche del 26 al 27: rehacer la sartén (`c04`) y los dedos (`c05`) con la animación nueva, la voz 1 y tu cuñado, y sustituir los MP4 conservando el nombre. Si no da tiempo a uno, se publica como está.
-- `curiosidades_04_la_sarten.mp4` (`c04`), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu sartén arde y echarle agua es un ERROR 🔥 ¿Qué harías tú? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo"
-- `curiosidades_05_los_dedos.mp4` (`c05`), revisado, para el 2026-12-27 a las 19:23 de España. Descripción: "Tus dedos NO se arrugan porque se llenen de agua 🖐️💧 ¿Lo sabías? 👇 #curiosidades #sabiasque #cuerpohumano #datoscuriosos #kivoo"
+- `curiosidades_04_la_sarten.mp4` (`s04`, animación nueva), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu sartén arde y echarle agua es un ERROR 🔥 ¿Qué harías tú? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo"
+- `curiosidades_05_los_dedos.mp4` (`s05`, animación nueva), revisado, para el 2026-12-27 a las 19:23 de España. Descripción: "Tus dedos NO se arrugan porque se llenen de agua 🖐️💧 ¿Lo sabías? 👇 #curiosidades #sabiasque #cuerpohumano #datoscuriosos #kivoo"
 - `pueblo_03_el_alcalde.mp4` (`p03`), revisado, para el 2026-12-28 a las 14:23 de España. Descripción: "En mi pueblo todos cumplen años… menos el alcalde 🎂🕯️ ¿Quién vive en la torre? 👇 #enmipueblo #historias #animacion #cuentos #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-28 a las 19:23 de España. Descripción: "Historia real: Australia mandó soldados contra unos pájaros… y ganaron los pájaros 🪶 ¿Tú habrías ganado? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida.
 
-Funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
+Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `bano.js` (mano, agua, baño, bañera). Con la antigua: funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
 
 Horario: 14:23 y 19:23 de España.
 
