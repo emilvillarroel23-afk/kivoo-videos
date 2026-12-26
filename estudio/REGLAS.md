@@ -14,3 +14,8 @@
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
 
 **Publicados:** `curiosidades_02_el_mar.mp4` (2026-12-26). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
+
+**En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
+- `curiosidades_03_el_ascensor.mp4` (`c03`), revisado, para el 2026-12-26 a las 18:23 UTC. Descripción: "Se para el ascensor y abrir las puertas es un ERROR 🛗 ¿Te ha pasado? 👇 #curiosidades #sabiasque #ascensor #consejos #kivoo"
+
+Funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).

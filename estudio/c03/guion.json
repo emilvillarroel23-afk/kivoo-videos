@@ -1,0 +1,11 @@
+[{"s":0,"t":"El ascensor se ha parado, y tú estás dentro.","p":0.2},{"s":0,"t":"La luz parpadea. Crees que te quedas sin aire.","p":0.3},
+{"s":1,"t":"Tu corazón va a mil.","p":0.15},{"s":1,"t":"Lo que hagas ahora te salva, o te pone en peligro.","p":0.3},
+{"s":2,"t":"El experto del flotador te dice:","p":0.1},{"s":2,"t":"¡Abre las puertas y sal!","p":0.3},{"s":2,"t":"¡Eso es un error!","p":0.35},
+{"s":3,"t":"El ascensor puede moverse de golpe mientras sales.","p":0.3},
+{"s":4,"t":"Y tranquilo: no te quedas sin aire. La cabina tiene ventilación.","p":0.35},
+{"s":5,"t":"Así que, uno: pulsa el botón de alarma.","p":0.35},
+{"s":6,"t":"Dos: di dónde estás, y si hay alguien herido.","p":0.3},
+{"s":7,"t":"Tres: no toques las puertas. Siéntate y espera.","p":0.35},
+{"s":8,"t":"El técnico llega, y te saca sin peligro.","p":0.35},
+{"s":9,"t":"Estás a salvo.","p":0.3},{"s":9,"t":"El experto dice que él ya lo sabía.","p":0.3},
+{"s":10,"t":"Y se sube al otro ascensor.","p":0.4},{"s":10,"t":"Espera. ¿Qué ha sido ese ruido?","p":0.9}]
