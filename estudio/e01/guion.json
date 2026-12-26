@@ -1,89 +1,9 @@
-[
-{
-"s": 0,
-"t": "En mi pueblo está prohibido tocar este interruptor.",
-"p": 0.1,
-"v": 1.02
-},
-{
-"s": 0,
-"t": "Lo dice el alcalde, que se desmaya por todo.",
-"p": 0.3
-},
-{
-"s": 1,
-"t": "¿Y qué hice yo?",
-"p": 0.35
-},
-{
-"s": 2,
-"t": "¡Tocarlo!",
-"p": 0.7
-},
-{
-"s": 3,
-"t": "¡El Sol seguía ahí!",
-"p": 0.1
-},
-{
-"s": 3,
-"t": "El alcalde me dio una medalla.",
-"p": 0.35
-},
-{
-"s": 4,
-"t": "Pero la Luna gritó:",
-"p": 0.08
-},
-{
-"s": 4,
-"t": "¡Genio, su luz tarda ocho minutos en llegar!",
-"p": 0.4
-},
-{
-"s": 5,
-"t": "O sea, que ya está apagado.",
-"p": 0.35,
-"v": 0.95
-},
-{
-"s": 6,
-"t": "El alcalde se desmayó.",
-"p": 0.25
-},
-{
-"s": 6,
-"t": "Se despertó.",
-"p": 0.2
-},
-{
-"s": 6,
-"t": "¡Y se desmayó otra vez!",
-"p": 0.35
-},
-{
-"s": 7,
-"t": "¡Y alguien robó el interruptor!",
-"p": 0.1
-},
-{
-"s": 7,
-"t": "Dejó una huella quemada, y medio bocadillo.",
-"p": 0.25
-},
-{
-"s": 8,
-"t": "El ladrón sigue en mi pueblo.",
-"p": 0.12
-},
-{
-"s": 8,
-"t": "Y yo sé quién es.",
-"p": 0.3
-},
-{
-"s": 8,
-"t": "La respuesta estará en mi perfil.",
-"p": 0.15
-}
-]
+[{"s":0,"t":"Australia mandó soldados contra unos pájaros.","p":0.12},{"s":1,"t":"Y ganaron los pájaros.","p":0.35},
+{"s":2,"t":"Es mil novecientos treinta y dos.","p":0.1},{"s":2,"t":"Unos veinte mil emús invaden los campos de trigo.","p":0.3},
+{"s":3,"t":"Los agricultores piden ayuda, y llega el ejército, con dos ametralladoras.","p":0.3},
+{"s":4,"t":"Parecía fácil: son pájaros que ni siquiera vuelan.","p":0.3},
+{"s":5,"t":"Pero los emús se separan, y corren en todas direcciones.","p":0.3},
+{"s":6,"t":"Una ametralladora se atasca.","p":0.25},{"s":7,"t":"Suben un arma a un camión.","p":0.12},{"s":7,"t":"¡Y el camión no los alcanza!","p":0.35},
+{"s":8,"t":"Los soldados se retiran.","p":0.2},{"s":9,"t":"Vuelven, y cazan a muchos. Pero los emús siguen allí.","p":0.35},
+{"s":10,"t":"Con los años, ayudó algo más sencillo: las vallas.","p":0.35},
+{"s":11,"t":"El experto del flotador dice que él les habría ganado.","p":0.3},{"s":12,"t":"Espera. ¿Qué es esa sombra?","p":0.9}]
