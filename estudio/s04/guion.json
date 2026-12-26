@@ -1,0 +1,10 @@
+[{"s":0,"t":"¡Tu sartén está ardiendo!","p":0.12},{"s":0,"t":"Y el fuego crece.","p":0.25},
+{"s":1,"t":"Lo que hagas ahora lo apaga, o quema la cocina.","p":0.3},
+{"s":2,"t":"Tu cuñado te dice:","p":0.1},{"s":2,"t":"¡Échale agua!","p":0.3},{"s":2,"t":"¡Eso es un error!","p":0.35},
+{"s":3,"t":"El agua hierve de golpe, y lanza el aceite en llamas.","p":0.4},
+{"s":4,"t":"Así que, uno: pon una tapa encima, y no muevas la sartén.","p":0.35},
+{"s":5,"t":"Dos: apaga la cocina.","p":0.35},
+{"s":6,"t":"Sin aire, el fuego se apaga.","p":0.2},{"s":6,"t":"No la destapes hasta que se enfríe.","p":0.35},
+{"s":7,"t":"¿No se apaga? Sal, cierra la puerta y llama a emergencias.","p":0.4},
+{"s":8,"t":"Estás a salvo.","p":0.3},{"s":8,"t":"Tu cuñado dice que él ya lo sabía.","p":0.3},
+{"s":9,"t":"Y se pone a freír un huevo.","p":0.4},{"s":9,"t":"Espera. ¿A qué huele?","p":0.9}]
