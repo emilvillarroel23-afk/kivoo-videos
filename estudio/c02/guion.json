@@ -1,0 +1,11 @@
+[{"s":0,"t":"El mar te está llevando.","p":0.15},{"s":0,"t":"Intentas volver a la playa, y cada vez está más lejos.","p":0.3},
+{"s":1,"t":"Te quedan pocas fuerzas.","p":0.15},{"s":1,"t":"Lo que hagas ahora te salva, o te agota.","p":0.3},
+{"s":2,"t":"El experto del flotador te dice:","p":0.1},{"s":2,"t":"¡Nada recto hacia la orilla!","p":0.3},{"s":2,"t":"¡Eso es un error!","p":0.35},
+{"s":3,"t":"Esto es una corriente de resaca.","p":0.15},{"s":3,"t":"Es como un río que sale de la playa.","p":0.15},{"s":3,"t":"Si luchas contra ella, te agotas.","p":0.3},
+{"s":4,"t":"Pero ojo: no te hunde. Te aleja.","p":0.35},
+{"s":5,"t":"Así que, uno: flota y respira.","p":0.3},
+{"s":6,"t":"Dos: levanta el brazo y pide ayuda.","p":0.3},
+{"s":7,"t":"Tres: nada de lado, en paralelo a la playa.","p":0.3},
+{"s":8,"t":"Y cuando ya no tire, vuelve a la arena.","p":0.35},
+{"s":9,"t":"Estás a salvo.","p":0.3},{"s":9,"t":"El experto dice que él ya lo sabía.","p":0.4},
+{"s":10,"t":"Espera. ¿Dónde está el experto?","p":0.9}]
