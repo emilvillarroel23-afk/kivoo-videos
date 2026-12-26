@@ -1,15 +1,13 @@
-# Reglas del canal (nueva etapa)
+# Reglas del canal
 
-Se empezó de nuevo: los videos anteriores (Luna, "En mi pueblo…", serie del ladrón) NO se publican.
-
-- **Historias locas**, cortas y completas (22-32 s), cada una distinta. Gancho potente en la primera frase, leído y hablado desde el primer fotograma. Final abierto con pregunta.
-- **Kivoo** es el presentador: sale y lo cuenta todo, moviendo la boca.
-- **Voz de narrador grave:** `voz.json` con `{"modelo":"voz_grave","tono":0.9,"vel":1.2,"musica":"misterio"}`. Frases cortas; comprobar la voz transcribiéndola.
-- **Subtítulos** grandes siempre.
+- **Curiosidades de todo tipo** (animales, espacio, historia, comida, cuerpo…), mezcladas en cada video. Nada de historias sueltas: "La nevera" (`h01`) no gustó. Los videos de antes (Luna, "En mi pueblo…", ladrón) no se publican.
+- **Formato de moda, con estilo propio.** Mirar qué funciona ahora y adaptar el formato, nunca copiar un video ajeno. Primero: "¿Verdad o mentira?" con cuenta atrás (`c01`). Ir variando.
+- **Kivoo** presenta: sale siempre y lo dice todo, moviendo la boca. Subtítulos grandes siempre.
+- Voz grave: `voz.json` con `{"modelo":"voz_grave","tono":0.94,"vel":1.2}`. Comprobarla transcribiéndola.
+- Gancho desde el primer fotograma, 22-32 s, y una última pregunta sin responder para que comenten.
+- Comprobar cada dato con una búsqueda y redactarlo con exactitud.
 - No le gusta: la abuela en Marte, la vaca DJ, los chistes de pompis.
-- Historias, personajes y dibujos propios. Para todos los públicos.
 - **Enseñar cada video al dueño y esperar su visto bueno antes de publicar.** Nada de avisos de 21:00 a 7:00, su hora.
 - No subir el MP4 a este repositorio hasta que lo apruebe.
 
-**Hechas**
-1. *La nevera* (`h01`): a las tres de la mañana me llamó mi propio número.
+**Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225).

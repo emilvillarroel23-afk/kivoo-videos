@@ -1,0 +1,6 @@
+[{"s":0,"t":"¿Verdad o mentira?","p":0.12},{"s":0,"t":"Si fallas una, me sigues.","p":0.25},
+{"s":1,"t":"Los pulpos tienen tres corazones.","v":0.92,"p":1.5},{"s":1,"t":"¡Verdad!","p":0.7},
+{"s":2,"t":"La Muralla China se ve desde la Luna.","v":0.9,"p":1.5},{"s":2,"t":"¡Mentira!","p":0.7},
+{"s":3,"t":"El plátano es una baya, pero la fresa no.","v":0.9,"p":1.5},{"s":3,"t":"¡Verdad!","p":0.7},
+{"s":4,"t":"Cleopatra vivió más cerca del viaje a la Luna que de la Gran Pirámide.","p":1.5},{"s":4,"t":"¡Verdad!","p":0.8},
+{"s":5,"t":"Y la última: Venus tarda más en girar que en dar la vuelta al Sol.","p":0.3},{"s":5,"t":"Esta la contestas tú.","p":0.9}]

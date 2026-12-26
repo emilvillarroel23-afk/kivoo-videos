@@ -28,6 +28,7 @@ for at,k in json.load(open(D+'/efectos.json')):
     if k=='pop':add(np.sin(2*np.pi*np.cumsum(900*np.exp(-q*9)+120)/sr)*np.exp(-q*12),at,.22)
     if k=='ring':
         z=np.arange(int(.9*sr))/sr;add(np.sign(np.sin(2*np.pi*(880+220*(np.floor(z*18)%2))*z))*np.minimum(1,(.9-z)*20)*(np.floor(z/.45)*.0+1),at,.035)
+    if k=='tic':add(pl(988,.18),at,.13)
     if k=='boom':
         z=np.arange(int(1.4*sr))/sr;add(np.sin(2*np.pi*(38*z+6*(1-np.exp(-z*9))))*np.exp(-z*3),at,.4)
     if k=='ding':add(pl(1318,.6)+pl(1975,.6),at,.05)
