@@ -1,9 +1,9 @@
-[{"s":0,"t":"En mi pueblo está prohibido tocar este interruptor.","p":0.1,"v":1.02},{"s":0,"t":"La última vez, mi abuela acabó en Marte.","p":0.2},
+[{"s":0,"t":"En mi pueblo está prohibido tocar este interruptor.","p":0.1,"v":1.02},{"s":0,"t":"Lo dice el alcalde, que se desmaya por todo.","p":0.3},
 {"s":1,"t":"¿Y qué hice yo?","p":0.35},
-{"s":2,"t":"¡Tocarlo con el pompis!","p":0.45},
-{"s":3,"t":"El Sol seguía ahí, ¡así que monté una fiesta con una vaca DJ!","voz":"El Sol seguía ahí, ¡así que monté una fiesta con una vaca diyéi!","p":0.35,"v":1.04},
-{"s":4,"t":"Y la Luna gritó:","p":0.08},{"s":4,"t":"¡Genio, su luz tarda ocho minutos en llegar!","p":0.4},
+{"s":2,"t":"¡Tocarlo!","p":0.7},
+{"s":3,"t":"¡El Sol seguía ahí!","p":0.1},{"s":3,"t":"El alcalde me dio una medalla.","p":0.35},
+{"s":4,"t":"Pero la Luna gritó:","p":0.08},{"s":4,"t":"¡Genio, su luz tarda ocho minutos en llegar!","p":0.4},
 {"s":5,"t":"O sea, que ya está apagado.","p":0.35,"v":0.95},
-{"s":6,"t":"El alcalde se desmayó.","p":0.3},{"s":6,"t":"La vaca se fue del país.","p":0.3},
+{"s":6,"t":"El alcalde se desmayó.","p":0.25},{"s":6,"t":"Se despertó.","p":0.2},{"s":6,"t":"¡Y se desmayó otra vez!","p":0.35},
 {"s":7,"t":"¡Y alguien robó el interruptor!","p":0.1},{"s":7,"t":"Dejó una huella quemada, y medio bocadillo.","p":0.25},
-{"s":8,"t":"En mi pueblo hay un ladrón con hambre.","p":0.1},{"s":8,"t":"¿Quién crees que es?","p":0.1},{"s":8,"t":"¡Dale a seguir! Quedan siete minutos.","p":0.1}]
+{"s":8,"t":"En mi pueblo hay un ladrón con hambre.","p":0.1},{"s":8,"t":"¿Quién crees que es?","p":0.12},{"s":8,"t":"¡Dale a seguir! Quedan siete minutos.","p":0.1}]

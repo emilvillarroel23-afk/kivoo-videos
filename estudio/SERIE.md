@@ -26,9 +26,11 @@
 7. *Encendidos:* "En mi pueblo la Luna guarda un secreto". Despierta a Kivoo; Fus vuelve a brillar.
 8. *Otro cartel:* "En mi pueblo ha aparecido otro interruptor". Final abierto.
 
-**Tono (pedido por el dueño del canal):** MUY LOCO. Humor absurdo, un disparate cada 2-3 s, efectos en pantalla (¡BOING!, ¡PLOF!), personajes que vuelven. **Voz aguda:** ya está puesta en `voz.py` (tono 1.28); no bajarla. Para pedir que sigan, decir "¡Dale a seguir!" ("sígueme" se entiende mal).
+**Tono (pedido por el dueño del canal):** MUY LOCO. Humor absurdo, algo divertido cada 2-3 s, efectos en pantalla (¡CLIC!, ¡PLOF!), personajes que vuelven. **Voz aguda:** ya está puesta en `voz.py` (tono 1.28); no bajarla. Para pedir que sigan, decir "¡Dale a seguir!" ("sígueme" se entiende mal).
 
-**Personajes extra:** la abuela (vive en Marte desde la última vez), la vaca DJ (huyó del país con su maleta), el alcalde (se desmaya por todo). Funciones en `e01/escenas.js`.
+**Le gusta al dueño del canal:** el alcalde (bombilla azul con chistera y bigote) que se desmaya por todo. Es el chiste fijo de la serie: sacarlo en cada episodio, con desmayos cada vez más ridículos (¡PLOF!, ¡REPLOF!). Funciones `alcalde` y `cae` en `e01/escenas.js`.
+
+**No le gusta, no usar:** la abuela en Marte, la vaca DJ y los chistes de pompis. El humor sale del alcalde, de los vecinos y de los giros de la historia, no de cosas metidas al azar.
 
 **Continuidad (apuntar tras publicar cada episodio)**
-- Ep. 1 hecho (`serie1_ep01_el_interruptor.mp4`, carpeta `e01`): Kivoo toca el interruptor con el pompis; el ladrón deja una huella quemada y medio bocadillo, y tiene hambre. Reloj final: 06:57.
+- Ep. 1 hecho (`serie1_ep01_el_interruptor.mp4`, carpeta `e01`): Kivoo toca el interruptor; el alcalde le da una medalla y se desmaya cuatro veces; el ladrón deja una huella quemada y medio bocadillo, y tiene hambre. Reloj final: 06:57.
