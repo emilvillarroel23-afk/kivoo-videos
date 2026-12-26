@@ -1,28 +1,30 @@
-# Kivoo y el Interruptor Prohibido
+# En mi pueblo… (serie de Kivoo)
 
-**Idea:** Kivoo, una bombilla curiosa, encuentra un interruptor que apaga cosas del universo. Lo pulsa. Mala idea.
+**Idea:** Kivoo cuenta las cosas absurdas que pasan en su pueblo, habitado por bombillas de colores. Una historia que sigue de un episodio a otro. Historia, personajes y dibujos propios: se usa el formato "en mi pueblo…", nunca se copia un video ajeno.
 
 **Personajes**
-- **Kivoo:** curioso, exagerado, cobarde pero de buen corazón. Narra y pone la voz de todos (siempre es él quien lo cuenta).
-- **Luna:** tranquila y sarcástica. La luna de cara sonriente del video 02.
-- **Fus:** un fusible quemado, pequeño, gris y con sombrero. Villano: quiere un universo sin luz.
+- **Kivoo:** curioso, exagerado, cobarde pero de buen corazón. Cuenta y pone la voz de todos.
+- **Los vecinos:** bombillas de colores (`kivoo(...,{col,hook:0})`). Siempre exageran.
+- **La Luna:** tranquila y sarcástica. Llama "genio" a Kivoo.
+- **Fus:** fusible quemado con sombrero de copa y ojos rojos. El ladrón. No decir su nombre hasta el episodio 4.
 
-**Formato de cada episodio (25-35 s)**
-1. Gancho en los 2 primeros segundos, con "EPISODIO N" en pantalla.
-2. Una frase de resumen (desde el episodio 2).
-3. Un problema, un giro y un dato científico real y comprobado.
-4. Final en suspenso + "Sígueme para el episodio N+1".
-Se debe entender sin haber visto los anteriores. Para todos los públicos.
+**Reglas de cada episodio (25-32 s)**
+1. Primera frase: "En mi pueblo…" + una regla o hecho absurdo. Leída y hablada desde el primer fotograma.
+2. Algo sale mal antes del segundo 7. Cambio de plano cada 2-4 s, zooms, sacudidas y al menos dos chistes.
+3. Un giro y un dato científico real y comprobado.
+4. Final en suspenso + una pregunta para comentar + "sígueme".
+5. Subtítulos siempre. "EPISODIO N" arriba. Desde el episodio 1, el reloj de cuenta atrás sigue bajando.
+6. Se entiende sin haber visto los anteriores. Para todos los públicos.
 
 **Temporada 1**
-1. *El interruptor:* Kivoo encuentra un interruptor con un cartel de "NO TOCAR". Lo toca. Se apaga el Sol. Dato: tardaríamos unos 8 minutos en enterarnos.
-2. *Ocho minutos:* cuenta atrás antes de la oscuridad. Alguien ha escondido el interruptor.
-3. *La huella:* con todo a oscuras, Kivoo es la única luz. Encuentra una huella de ceniza.
-4. *Fus:* aparece el villano. También él fue una luz, hasta que se quemó.
-5. *El trato:* Fus devuelve el Sol si Kivoo le da su propia luz.
-6. *La última chispa:* Kivoo acepta y se apaga. Final de infarto.
-7. *Encendidos:* la Luna refleja un rayo guardado y despierta a Kivoo. Fus también vuelve a brillar.
-8. *Un interruptor más:* todo en paz... hasta que aparece otro cartel de "NO TOCAR".
+1. *El interruptor:* "En mi pueblo está prohibido tocar este interruptor". Kivoo apaga el Sol y alguien roba el interruptor. Dato: la luz tarda unos 8 minutos. Reloj: 06:56.
+2. *Todos sospechosos:* "En mi pueblo todos tienen una coartada… menos uno". Interrogatorio absurdo a los vecinos.
+3. *A oscuras:* "En mi pueblo ya no existe el día". Se acaba el tiempo y Kivoo es la única luz.
+4. *Fus:* "En mi pueblo vive alguien que nadie nombra". Fue la bombilla más brillante hasta que se quemó.
+5. *El trato:* "En mi pueblo se puede comprar el Sol". Precio: la luz de Kivoo.
+6. *La última chispa:* "En mi pueblo hoy nadie habla". Kivoo acepta y se apaga.
+7. *Encendidos:* "En mi pueblo la Luna guarda un secreto". Despierta a Kivoo; Fus vuelve a brillar.
+8. *Otro cartel:* "En mi pueblo ha aparecido otro interruptor". Final abierto.
 
 **Continuidad (apuntar tras publicar cada episodio)**
-- (aún no se ha publicado ninguno)
+- Ep. 1 hecho (`serie1_ep01_el_interruptor.mp4`, carpeta `e01`): huella quemada junto al poste, silueta con sombrero.

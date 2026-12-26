@@ -1,0 +1,8 @@
+[{"s":0,"t":"En mi pueblo está prohibido tocar este interruptor.","p":0.1,"v":1.02},{"s":0,"t":"Porque apaga el Sol.","p":0.2},
+{"s":1,"t":"¿Y qué hice yo?","p":0.4},
+{"s":2,"t":"¡Tocarlo!","p":0.4},
+{"s":3,"t":"Miré al cielo, y el Sol seguía ahí.","p":0.12,"v":1.06},{"s":3,"t":"¡Era mentira! ¡Soy un genio!","p":0.3},
+{"s":4,"t":"Y la Luna me dijo:","p":0.1,"v":1.08},{"s":4,"t":"Genio, su luz tarda ocho minutos en llegar.","p":0.45},
+{"s":5,"t":"O sea, que ya está apagado.","p":0.35,"v":0.95},
+{"s":6,"t":"Corrí a encenderlo otra vez, y...","p":0.12,"v":1.06},{"s":6,"t":"¡El interruptor no estaba!","p":0.12},{"s":6,"t":"Solo quedaba una huella quemada.","p":0.25},
+{"s":7,"t":"En mi pueblo hay un ladrón. ¿Quién crees que es?","p":0.12},{"s":7,"t":"Sígueme, porque nos quedan siete minutos.","p":0.1}]
