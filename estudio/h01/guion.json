@@ -1,0 +1,62 @@
+[
+{
+"s": 0,
+"t": "A las tres de la mañana, me llamó mi propio número.",
+"p": 0.3
+},
+{
+"s": 1,
+"t": "Contesté.",
+"p": 0.25
+},
+{
+"s": 1,
+"t": "Era yo, pero del futuro.",
+"p": 0.3
+},
+{
+"s": 2,
+"t": "Solo me dijo: no abras la nevera.",
+"p": 0.4
+},
+{
+"s": 3,
+"t": "¿Y qué hice?",
+"p": 0.3
+},
+{
+"s": 3,
+"t": "La abrí, claro.",
+"p": 0.35
+},
+{
+"s": 4,
+"t": "Dentro estaba yo otra vez, comiéndome mi yogur.",
+"p": 0.35
+},
+{
+"s": 5,
+"t": "Me miró y dijo: tú tampoco hiciste caso, ¿eh?",
+"p": 0.35
+},
+{
+"s": 6,
+"t": "Detrás de él había otra nevera. Y otra. Y otra.",
+"p": 0.35
+},
+{
+"s": 7,
+"t": "Entonces, volvió a sonar el teléfono.",
+"p": 0.4
+},
+{
+"s": 8,
+"t": "Esta vez dijo: no te des la vuelta.",
+"p": 0.55
+},
+{
+"s": 9,
+"t": "¿Tú te darías la vuelta?",
+"p": 0.2
+}
+]
