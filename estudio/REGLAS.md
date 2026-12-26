@@ -13,3 +13,5 @@
 - No subir el MP4 a este repositorio hasta que lo apruebe.
 
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
+
+**Publicados:** `curiosidades_02_el_mar.mp4` (2026-12-26). Le encantó: seguir este formato. Pendiente de respuesta: `c01` (¿Verdad o mentira?).
