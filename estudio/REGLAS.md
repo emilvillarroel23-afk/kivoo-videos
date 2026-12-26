@@ -16,6 +16,8 @@
 **Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
-- (vacía)
+- `curiosidades_04_la_sarten.mp4` (`c04`), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu sartén arde y echarle agua es un ERROR 🔥 ¿Qué harías tú? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo"
 
 Funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
+
+Horario: 14:23 y 19:23 de España.
