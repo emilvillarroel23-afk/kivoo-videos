@@ -4,6 +4,7 @@
 - **Formato de moda, con estilo propio.** Mirar qué funciona ahora y adaptar el formato, nunca copiar un video ajeno. Primero: "¿Verdad o mentira?" con cuenta atrás (`c01`). Ir variando.
 - **Formato que le gusta (referencia que mandó):** situación de peligro en segunda persona ("te pasa a ti"), algo que se agota en pantalla, un "experto" que lo hace mal, pasos claros y útiles, y un final que se une con el principio. Historia, guion y dibujos siempre propios. Ejemplo: `c02` (batería de fuerza, experto del flotador de pato).
 - En consejos de seguridad, solo lo que digan fuentes oficiales.
+- **Dos tipos al día:** a las 14:23 un peligro (`c02`-`c04`) y a las 19:23 una curiosidad del tipo "lo que creías es mentira" (`c05`): desmentir algo en la primera frase, una sola idea explicada por dentro, comparaciones fáciles y un final que enlaza con el principio para que se repita. Comparar cuál funciona mejor. Si hay varios en cola, publicar solo uno por vez, el de esa hora.
 - **Kivoo** presenta: sale siempre y lo dice todo, moviendo la boca. Subtítulos grandes siempre.
 - Voz grave: `voz.json` con `{"modelo":"voz_grave","tono":0.94,"vel":1.2}`. Comprobarla transcribiéndola.
 - Gancho desde el primer fotograma, 22-32 s, y una última pregunta sin responder para que comenten.
@@ -17,7 +18,10 @@
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
 - `curiosidades_04_la_sarten.mp4` (`c04`), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu sartén arde y echarle agua es un ERROR 🔥 ¿Qué harías tú? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo"
+- `curiosidades_05_los_dedos.mp4` (`c05`), revisado, para el 2026-12-27 a las 19:23 de España. Descripción: "Tus dedos NO se arrugan porque se llenen de agua 🖐️💧 ¿Lo sabías? 👇 #curiosidades #sabiasque #cuerpohumano #datoscuriosos #kivoo"
 
 Funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
 
 Horario: 14:23 y 19:23 de España.
+
+Siguiente peligro: tormenta en el campo.
