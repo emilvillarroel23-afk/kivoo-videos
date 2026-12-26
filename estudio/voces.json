@@ -1,0 +1,31 @@
+{
+ "1": {
+  "modelo": "voces/kokoro-multi-lang-v1_0",
+  "motor": "kokoro",
+  "sid": 29,
+  "tono": 1,
+  "vel": 1.22
+ },
+ "2": {
+  "modelo": "voces/kokoro-multi-lang-v1_0",
+  "motor": "kokoro",
+  "sid": 28,
+  "tono": 1,
+  "vel": 1.2
+ },
+ "3": {
+  "modelo": "voces/vits-piper-es_ES-sharvard-medium",
+  "tono": 1,
+  "vel": 1.25
+ },
+ "4": {
+  "modelo": "voces/vits-piper-es_AR-daniela-high",
+  "tono": 1,
+  "vel": 0.97
+ },
+ "5": {
+  "modelo": "voces/vits-piper-es_MX-ald-medium",
+  "tono": 1,
+  "vel": 1.4
+ }
+}
