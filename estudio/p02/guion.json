@@ -1,0 +1,9 @@
+[{"s":0,"t":"En mi pueblo hay una gallina de piedra,","p":0.02},{"s":0,"t":"que cada noche da un paso.","p":0.4},
+{"s":1,"t":"Se lo dije al alcalde.","p":0.2},{"s":1,"t":"Se desmayó.","p":0.45},
+{"s":2,"t":"Tu cuñado dijo: eso es el viento.","p":0.45},
+{"s":3,"t":"Así que me quedé a vigilarla.","p":0.15},{"s":3,"t":"Una hora. Dos horas. Nada.","p":0.35},
+{"s":4,"t":"Parpadeé.","p":0.45},{"s":4,"t":"¡Y estaba más cerca!","p":0.45},
+{"s":5,"t":"Seguí sus huellas.","p":0.15},{"s":5,"t":"¡Iba directa a casa del alcalde!","p":0.35},
+{"s":6,"t":"El alcalde se despertó.","p":0.2},{"s":6,"t":"La vio.","p":0.3},{"s":6,"t":"Y se desmayó otra vez.","p":0.5},
+{"s":7,"t":"Hoy, la gallina no está.","p":0.2},{"s":7,"t":"Solo queda un huevo de piedra.","p":0.4},
+{"s":8,"t":"Y el huevo se está moviendo.","p":0.5},{"s":8,"t":"No parpadees.","p":0.9}]
