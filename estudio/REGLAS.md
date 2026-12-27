@@ -31,13 +31,12 @@
 
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
 
-**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
+**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
-- `curiosidades_05_los_dedos.mp4` (`s05`, animación nueva), revisado, para el 2026-12-27 a las 14:23 de España. Descripción: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 ¿Sabes para qué? 👇 #curiosidades #sabiasque #cuerpohumano #datoscuriosos #kivoo" Publicarlo tal como está (Kivoo bombilla).
 - `pueblo_06_el_crush.mp4` (`p08`), revisado, para el 2026-12-27 a las 19:23 de España. Sustituye a `pueblo_05_la_luz` (misma idea: no publicar `pueblo_05`). Descripción: "En mi pueblo, cuando alguien piensa en ti, se te enciende una luz 💡 Y yo tengo un crush 😳 ¿Quién enciende la tuya? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `curiosidades_04_la_sarten.mp4` (`s04`, animación nueva), revisado, para el 2026-12-28 a las 14:23 de España. Descripción: "Tu cuñado está a punto de quemarte la cocina 🔥 ¿Tú harías lo mismo? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo" Publicarlo tal como está (Kivoo bombilla).
-- `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-28 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. **Antes de publicarlo, rehacerlo en el estilo 3D con Kivoo humano y la voz natural**; si no da tiempo, publicar esta versión.
+- `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-28 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
 
 Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `bano.js` (mano, agua, baño, bañera). Con la antigua: funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
 
@@ -50,6 +49,7 @@ Historias hechas: emús de 1932 (`r02`). La siguiente (2026-12-30, 19:23), de fi
 Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA).
 1. `pueblo_06_el_crush.mp4`, con Kivoo de pelo amarillo peinado (2026-12-28). Título: "En mi pueblo, si alguien piensa en ti, se te enciende una luz 💡 #shorts". Poner "Historia de ficción" en la descripción. (el usuario pidió que sea la prioridad)
 2. `curiosidades_03_el_ascensor.mp4` (2026-12-29). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
+3. `curiosidades_05_los_dedos.mp4` (2026-12-30). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
