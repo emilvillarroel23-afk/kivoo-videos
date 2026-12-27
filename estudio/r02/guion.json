@@ -1,9 +1,9 @@
-[{"s":0,"t":"Australia mandó soldados contra unos pájaros.","p":0.12},{"s":1,"t":"Y ganaron los pájaros.","p":0.35},
-{"s":2,"t":"Es mil novecientos treinta y dos.","p":0.1},{"s":2,"t":"Unos veinte mil emús invaden los campos de trigo.","p":0.3},
+[{"s":0,"t":"Mandaron soldados con ametralladoras contra unos pájaros.","p":0.12},{"s":1,"t":"Elige ahora: ¿quién ganó?","p":0.35},
+{"s":2,"t":"Australia, mil novecientos treinta y dos.","p":0.1},{"s":2,"t":"Unos veinte mil emús invaden los campos de trigo.","p":0.3},
 {"s":3,"t":"Los agricultores piden ayuda, y llega el ejército, con dos ametralladoras.","p":0.3},
 {"s":4,"t":"Parecía fácil: son pájaros que ni siquiera vuelan.","p":0.3},
 {"s":5,"t":"Pero los emús se separan, y corren en todas direcciones.","p":0.3},
 {"s":6,"t":"Una ametralladora se atasca.","p":0.25},{"s":7,"t":"Suben un arma a un camión.","p":0.12},{"s":7,"t":"¡Y el camión no los alcanza!","p":0.35},
-{"s":8,"t":"Los soldados se retiran.","p":0.2},{"s":9,"t":"Vuelven, y cazan a muchos. Pero los emús siguen allí.","p":0.35},
+{"s":8,"t":"Los soldados se retiran.","p":0.2},{"s":9,"t":"Vuelven, y cazan a muchos. Pero siguen allí: ganan los emús.","p":0.35},
 {"s":10,"t":"Con los años, ayudó algo más sencillo: las vallas.","p":0.35},
 {"s":11,"t":"Tu cuñado dice que él les habría ganado.","p":0.3},{"s":12,"t":"Espera. ¿Qué es esa sombra?","p":0.9}]
