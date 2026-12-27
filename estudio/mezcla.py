@@ -14,6 +14,8 @@ if MIS:
     for b in range(int(T0/.5)):
         add(pl([220,207.7,261.6,246.9][(b//4)%4]*(2 if b%4==2 else 1),.5),b*.5,.028)
         if b%2==0:q=np.arange(int(.03*sr))/sr;add(np.sin(2*np.pi*2400*q)*np.exp(-q*220),b*.5,.05)
+elif os.path.exists(D+'/voz.json') and json.load(open(D+'/voz.json')).get('musica')=='cuento':
+    for b in range(int(T0/.42)):add(pl([261.6,329.6,392,523.3,220,261.6,329.6,440,174.6,220,261.6,349.2,196,246.9,293.7,392][b%16]*(2 if b%4==3 else 1),.9)*(.8+.2*(b%2==0)),b*.42,.026)
 else:
   for b in range(int(T0/.28)):
       add(pl(ch[(b//2)%16]*(2 if b%2 else 1)),b*.28,.03)
