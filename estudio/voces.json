@@ -27,5 +27,15 @@
   "modelo": "voces/vits-piper-es_MX-ald-medium",
   "tono": 1,
   "vel": 1.4
+ },
+ "6": {
+  "modelo": "voces/kokoro-multi-lang-v1_0",
+  "motor": "kokoro",
+  "sid": 29,
+  "tono": 1,
+  "vel": 1.2,
+  "lang": "es-419",
+  "viva": 1.12,
+  "agudo": 1.31
  }
 }

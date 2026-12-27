@@ -9,6 +9,9 @@ t=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=mc))
 sr=44100;P=C.get('tono',1.28);Q=C.get('vel',.9);out=[np.zeros(int(.12*sr))];T=.12;L=[]
 for e in G:
     a=t.generate(e.get("voz",e["t"]),sid=C.get("sid",0),speed=e.get("v",.98)*Q);y=np.array(a.samples);on=np.where(abs(y)>.02*abs(y).max())[0];y=y[max(0,on[0]-300):on[-1]+900]
+    if C.get('viva'): # más entonación (viva) y tono (agudo) sin deformar el timbre
+        import pyworld as pw;fs=a.sample_rate;yd=y.astype(np.float64);f0,tt=pw.harvest(yd,fs,f0_floor=70,f0_ceil=420);sp=pw.cheaptrick(yd,f0,tt,fs);ap=pw.d4c(yd,f0,tt,fs);k=f0>0;md=np.median(f0[k]) if k.any() else 1
+        f0[k]=np.clip(md*C.get('agudo',1)*(f0[k]/md)**C['viva'],80,400);y=pw.synthesize(f0,sp,ap,fs)
     n=int(len(y)/a.sample_rate/P*sr);y=np.interp(np.linspace(0,len(y)-1,n),np.arange(len(y)),y);y=y/np.sqrt((y**2).mean())*.14
     L.append({"s":e["s"],"t":e["t"],"a":round(T,3),"b":round(T+n/sr,3)});g=e.get("p",.18);out+=[y,np.zeros(int(g*sr))];T+=n/sr+g
 v=np.concatenate(out+[np.zeros(int(.5*sr))]);T=len(v)/sr
