@@ -31,7 +31,7 @@ for s,ls in E.items():
     cu.append(len(y))
     for j,l in enumerate(ls):
         z=junta(recorta(y[cu[j]:cu[j+1]]));z=z/np.sqrt((z**2).mean())*.14;k=min(300,len(z)//4);z[:k]*=np.linspace(0,1,k);z[-k:]*=np.linspace(1,0,k)
-        d=len(z)/SR;L.append({"s":s,"t":l['t'],"a":round(T,3),"b":round(T+d,3)});g=max(.12,l.get('p',.18)*F);out+=[z,np.zeros(int(g*SR))];T+=d+int(g*SR)/SR
+        d=len(z)/SR;L.append({"s":s,"t":l['t'],"a":round(T,3),"b":round(T+d,3),**({"v":l["v"]} if "v" in l else {})});g=max(.12,l.get('p',.18)*F);out+=[z,np.zeros(int(g*SR))];T+=d+int(g*SR)/SR
 v=np.concatenate(out+[np.zeros(int(.7*SR))]);T=len(v)/SR;f=SR//30;N=np.array([np.sqrt((v[i*f:(i+1)*f]**2).mean()) if i*f<len(v) else 0 for i in range(int(T*30)+1)]);N=np.clip(N/.22,0,1)**.8
 J=lambda q:json.dumps(q,ensure_ascii=False);open(O+'/tiempos.js','w').write(f"const LIN={J(L)},ENV={J([round(float(q),2) for q in N])},DUR={T};")
 np.save(O+'/voz.npy',v);w=wave.open(O+'/voz.wav','wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((np.clip(v,-1,1)*32767).astype('<i2').tobytes());w.close();print(round(T,1));[print(l['s'],l['a'],round(l['b']-l['a'],2),round(len(l['t'])/(l['b']-l['a'])),l['t'][:40]) for l in L]
