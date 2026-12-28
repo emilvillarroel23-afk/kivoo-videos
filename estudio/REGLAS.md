@@ -35,6 +35,7 @@
 **Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23), `pueblo_07_la_cita.mp4` (2026-12-28, 19:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
+- `curiosidades_06_la_tormenta.mp4` (`s06`, con `tormenta.js`), revisado, para el 2026-12-29 a las 14:23 de España. Descripción: "Este árbol es una TRAMPA ⛈️ ¿Tú te meterías debajo? 👇 #curiosidades #sabiasque #tormenta #consejos #kivoo" Consejos comprobados con NWS, NOAA y CDC.
 - `pueblo_08_la_tortuga.mp4` (`p10`), revisado, para el 2026-12-29 a las 19:23 de España (en lugar de la curiosidad). Tercera de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo está PROHIBIDO saltar 🚫 Y ayer, Vera y yo descubrimos por qué 😳 ¿Adónde irías tú? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
 
@@ -42,7 +43,7 @@ Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `ba
 
 Horario: 14:23 y 19:23 de España.
 
-Siguiente peligro: tormenta en el campo.
+Peligros hechos: el mar, el ascensor, la sartén, la tormenta. El siguiente (2026-12-30, 14:23), tema nuevo.
 Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). La siguiente de ficción (2027-01-01, 19:23): la cuarta, con el sitio que más pidan en los comentarios, o el cartero que recibe una carta suya con fecha de mañana, salvo que el usuario elija otra.
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)

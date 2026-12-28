@@ -1,0 +1,3 @@
+import json,re
+L=json.loads(re.search(r'LIN=(\[.*?\]),ENV',open('s06/tiempos.js').read()).group(1));g=lambda s,k=0:[l for l in L if l['s']==s][k]['a'];D=lambda s:g(s+1)-g(s)
+json.dump(sorted([[0.02,"boom"],[.35,"pop"],[g(0,1),"pop"],[g(1)+.82,"boom"],[g(2,1),"pop"],[g(2,2),"boom"],[g(3)+D(3)*.18-.08,"boom"],[g(3)+D(3)*.55,"boom"],[g(4),"ding"],[g(4)+D(4)*.4,"pop"],[g(4)+D(4)*.75,"pop"],[g(5)+.27,"boom"],[g(5)+D(5)*.58,"pop"],[g(6),"ding"],[g(6,1)+.2,"pop"],[g(7),"ding"],[g(7)+.47,"boom"]]+[[g(7)+D(7)*(.5+k*.07),"tic"] for k in range(6)]+[[g(8),"ding"],[g(8)+D(8)*.66,"pop"],[g(9)+.87,"boom"]]),open('s06/efectos.json','w'))

@@ -1,0 +1,10 @@
+[{"s":0,"t":"Este árbol es una trampa.","p":0.12},{"s":0,"t":"¿Tú te meterías debajo?","p":0.3},
+{"s":1,"t":"Te pilla una tormenta en mitad del campo.","p":0.3},
+{"s":2,"t":"Tu cuñado dice:","p":0.1},{"s":2,"t":"¡Aquí no nos mojamos!","p":0.3},{"s":2,"t":"¡Eso es un error!","p":0.35},
+{"s":3,"t":"Si cae un rayo en el árbol, puede saltar hasta ti.","p":0.4},
+{"s":4,"t":"Así que, uno: corre a un edificio, o a un coche cerrado.","p":0.35},
+{"s":5,"t":"El rayo pasa por fuera. Tú, no toques el metal.","p":0.35},
+{"s":6,"t":"Dos: ¿no hay nada cerca? Ve a una zona baja, lejos de los árboles.","p":0.2},{"s":6,"t":"Y no te tumbes.","p":0.35},
+{"s":7,"t":"Tres: cuando oigas el último trueno, espera treinta minutos.","p":0.4},
+{"s":8,"t":"Mira, ya sale el sol.","p":0.3},{"s":8,"t":"Tu cuñado quiere irse ya. Solo han pasado cinco minutos.","p":0.35},
+{"s":9,"t":"¿Tú saldrías?","p":0.9}]
