@@ -31,10 +31,9 @@
 
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
 
-**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
+**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
-- `curiosidades_04_la_sarten.mp4` (`s04`, animación nueva), revisado, para el 2026-12-28 a las 14:23 de España. Descripción: "Tu cuñado está a punto de quemarte la cocina 🔥 ¿Tú harías lo mismo? 👇 #curiosidades #sabiasque #cocina #consejos #kivoo" Publicarlo tal como está (Kivoo bombilla).
 - `pueblo_07_la_cita.mp4` (`p09`), revisado, para el 2026-12-28 a las 19:23 de España. Segunda historia de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo, si te enamoras, dejas de tocar el suelo 🎈 Y hoy tengo mi primera cita con Vera 😳 ¿Por quién saldrías volando? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
 
@@ -46,10 +45,10 @@ Siguiente peligro: tormenta en el campo.
 Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; la tercera parte debe contar qué era). La siguiente de ficción (2027-01-01, 19:23): la tercera de Kivoo y Vera o el cartero que recibe una carta suya con fecha de mañana, salvo que el usuario elija otra.
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
-Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA).
-1. `pueblo_06_el_crush.mp4`, con Kivoo de pelo amarillo peinado (2026-12-28). Título: "En mi pueblo, si alguien piensa en ti, se te enciende una luz 💡 #shorts". Poner "Historia de ficción" en la descripción. (el usuario pidió que sea la prioridad)
+Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el_crush.mp4` (2026-12-28, id 2sk9Tj-I6J8).
 2. `curiosidades_03_el_ascensor.mp4` (2026-12-29). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
 3. `curiosidades_05_los_dedos.mp4` (2026-12-30). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
+4. `curiosidades_04_la_sarten.mp4` (2026-12-31). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
