@@ -32,10 +32,9 @@
 
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
 
-**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
+**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23), `pueblo_07_la_cita.mp4` (2026-12-28, 19:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
-- `pueblo_07_la_cita.mp4` (`p09`), revisado, para el 2026-12-28 a las 19:23 de España. Segunda historia de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo, si te enamoras, dejas de tocar el suelo 🎈 Y hoy tengo mi primera cita con Vera 😳 ¿Por quién saldrías volando? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `pueblo_08_la_tortuga.mp4` (`p10`), revisado, para el 2026-12-29 a las 19:23 de España (en lugar de la curiosidad). Tercera de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo está PROHIBIDO saltar 🚫 Y ayer, Vera y yo descubrimos por qué 😳 ¿Adónde irías tú? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
 
