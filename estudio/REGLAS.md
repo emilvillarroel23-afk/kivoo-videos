@@ -12,6 +12,7 @@
 - **Peinados (última decisión, 2026-12-27):** todos con pelo liso y ordenado (`ordenado`), también Kivoo: AMARILLO normal, sin despeinar, con la interrogación roja. Descartados el rubio de mechones (parecía paja) y la melena azul (`melena`).
 - **YouTube (lo pidió el 2026-12-27):** canal kivoo215. Subir también allí los videos que salen en TikTok, menos `video_01_tierra_frena`. Antes de subir, mirar el historial para no repetir.
 - **Movimiento como en el video de @frabyespanol:** los personajes caminan (`paso`), gesticulan al hablar, y la cámara gira despacio y cambia de plano a mitad de frase (bloque de cámara al final de `draw` en `p08/escenas.js`). Comprobar que Kivoo no se salga del plano.
+- **Una voz por personaje (pidió "nuevas voces" el 2026-12-28):** Kivoo, la natural 3; Vera, el alcalde y la tortuga, voces inventadas con `disena_personajes.py` (muestras en `voz_vera/`, `voz_alcalde/`, `voz_tortuga/`). En `guion.json`, `"v":"vera"`; una sola voz por escena. Al alcalde se le baja el tono (0,74) y a la tortuga se le pasa `gigante.sh`, antes de `monta_voz.py`. Ejemplo: `p10`.
 - **El crush de Kivoo es Vera**, la de la floristería (idea del usuario). Tierno e inocente; puede volver a salir en otras historias.
 - **Voz del usuario (la ha pedido el 2026-12-27, opción "copia"):** cuando mande su grabación, guardarla en `mi_voz/` (nunca se sube: el repositorio es público), aplicarla con `clon.py` (`preparar_clon.sh`) sobre la voz 6, enseñarle 3 versiones y esperar a que elija. Hasta entonces, voz 6. Solo su propia voz.
 - **Gancho tipo referencia:** la regla imposible en la primera frase, se ve pasar en el fotograma 0, y enseguida "todos… menos yo".
@@ -35,6 +36,7 @@
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
 - `pueblo_07_la_cita.mp4` (`p09`), revisado, para el 2026-12-28 a las 19:23 de España. Segunda historia de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo, si te enamoras, dejas de tocar el suelo 🎈 Y hoy tengo mi primera cita con Vera 😳 ¿Por quién saldrías volando? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
+- `pueblo_08_la_tortuga.mp4` (`p10`), revisado, para el 2026-12-29 a las 19:23 de España (en lugar de la curiosidad). Tercera de Kivoo y Vera (se entiende sola). Descripción: "En mi pueblo está PROHIBIDO saltar 🚫 Y ayer, Vera y yo descubrimos por qué 😳 ¿Adónde irías tú? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo"
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
 
 Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `bano.js` (mano, agua, baño, bañera). Con la antigua: funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
@@ -42,14 +44,15 @@ Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `ba
 Horario: 14:23 y 19:23 de España.
 
 Siguiente peligro: tormenta en el campo.
-Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; la tercera parte debe contar qué era). La siguiente de ficción (2027-01-01, 19:23): la tercera de Kivoo y Vera o el cartero que recibe una carta suya con fecha de mañana, salvo que el usuario elija otra.
+Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). La siguiente de ficción (2027-01-01, 19:23): la cuarta, con el sitio que más pidan en los comentarios, o el cartero que recibe una carta suya con fecha de mañana, salvo que el usuario elija otra.
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
 Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el_crush.mp4` (2026-12-28, id 2sk9Tj-I6J8).
 1. `pueblo_07_la_cita.mp4` (2026-12-29, lo aprobó el usuario). Título: "En mi pueblo, si te enamoras, dejas de tocar el suelo 🎈 #shorts". Poner "Historia de ficción" en la descripción.
-2. `curiosidades_03_el_ascensor.mp4` (2026-12-30). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
-3. `curiosidades_05_los_dedos.mp4` (2026-12-31). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
-4. `curiosidades_04_la_sarten.mp4` (2027-01-01). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
+2. `pueblo_08_la_tortuga.mp4` (2026-12-30, seguido de la cita). Título: "En mi pueblo está PROHIBIDO saltar 🚫 #shorts". Poner "Historia de ficción" en la descripción.
+3. `curiosidades_03_el_ascensor.mp4` (2026-12-31). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
+4. `curiosidades_05_los_dedos.mp4` (2027-01-01). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
+5. `curiosidades_04_la_sarten.mp4` (2027-01-02). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
