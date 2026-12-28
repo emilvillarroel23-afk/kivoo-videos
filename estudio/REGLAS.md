@@ -46,9 +46,10 @@ Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (l
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
 Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el_crush.mp4` (2026-12-28, id 2sk9Tj-I6J8).
-2. `curiosidades_03_el_ascensor.mp4` (2026-12-29). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
-3. `curiosidades_05_los_dedos.mp4` (2026-12-30). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
-4. `curiosidades_04_la_sarten.mp4` (2026-12-31). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
+1. `pueblo_07_la_cita.mp4` (2026-12-29, lo aprobó el usuario). Título: "En mi pueblo, si te enamoras, dejas de tocar el suelo 🎈 #shorts". Poner "Historia de ficción" en la descripción.
+2. `curiosidades_03_el_ascensor.mp4` (2026-12-30). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
+3. `curiosidades_05_los_dedos.mp4` (2026-12-31). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
+4. `curiosidades_04_la_sarten.mp4` (2027-01-01). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
