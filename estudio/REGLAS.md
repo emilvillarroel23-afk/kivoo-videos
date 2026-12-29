@@ -12,7 +12,7 @@
 - **Peinados (última decisión, 2026-12-27):** todos con pelo liso y ordenado (`ordenado`), también Kivoo: AMARILLO normal, sin despeinar, con la interrogación roja. Descartados el rubio de mechones (parecía paja) y la melena azul (`melena`).
 - **YouTube (lo pidió el 2026-12-27):** canal kivoo215. Subir también allí los videos que salen en TikTok, menos `video_01_tierra_frena`. Antes de subir, mirar el historial para no repetir.
 - **Movimiento como en el video de @frabyespanol:** los personajes caminan (`paso`), gesticulan al hablar, y la cámara gira despacio y cambia de plano a mitad de frase (bloque de cámara al final de `draw` en `p08/escenas.js`). Comprobar que Kivoo no se salga del plano.
-- **Una voz por personaje (pidió "nuevas voces" el 2026-12-28):** Kivoo, la natural 3; Vera, el alcalde y la tortuga, voces inventadas con `disena_personajes.py` (muestras en `voz_vera/`, `voz_alcalde/`, `voz_tortuga/`). En `guion.json`, `"v":"vera"`; una sola voz por escena. Al alcalde se le baja el tono (0,74) y a la tortuga se le pasa `gigante.sh`, antes de `monta_voz.py`. Ejemplo: `p10`.
+- **Una voz por personaje (pidió "nuevas voces" el 2026-12-28):** Kivoo, la natural 3; Vera, el alcalde, la tortuga y la tortuga pequeña (`bebe`), voces inventadas con `disena_personajes.py` (muestras en `voz_vera/`, `voz_alcalde/`, `voz_tortuga/`). En `guion.json`, `"v":"vera"`; una sola voz por escena. Al alcalde se le baja el tono (0,74) y a la tortuga se le pasa `gigante.sh`, antes de `monta_voz.py`. Ejemplo: `p10`.
 - **El crush de Kivoo es Vera**, la de la floristería (idea del usuario). Tierno e inocente; puede volver a salir en otras historias.
 - **Voz del usuario (la ha pedido el 2026-12-27, opción "copia"):** cuando mande su grabación, guardarla en `mi_voz/` (nunca se sube: el repositorio es público), aplicarla con `clon.py` (`preparar_clon.sh`) sobre la voz 6, enseñarle 3 versiones y esperar a que elija. Hasta entonces, voz 6. Solo su propia voz.
 - **Gancho tipo referencia:** la regla imposible en la primera frase, se ve pasar en el fotograma 0, y enseguida "todos… menos yo".
@@ -37,21 +37,22 @@
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
 - `curiosidades_07_el_perro.mp4` (`s07`, con `perro.js`), revisado, para el 2026-12-30 a las 14:23 de España. Descripción: "Este perro corre hacia ti 🐕 ¿Tú saldrías corriendo? 👇 #curiosidades #sabiasque #perros #consejos #kivoo" Consejos comprobados con CDC y AVMA.
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
+- `pueblo_09_la_isla.mp4` (`p11`), revisado, para el 2027-01-01 a las 19:23 de España. Cuarta de Kivoo y Vera (se entiende sola). Descripción: "Mi pueblo se ha ido andando 🐢 Y nos hemos dejado a Vera 😱 ¿Quién crees que vive en la casita? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo" En YouTube, el 2027-01-02, antes de los demás: título "Mi pueblo se ha ido andando… y nos hemos dejado a Vera 😱 #shorts", con "Historia de ficción".
 
 Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `bano.js` (mano, agua, baño, bañera). Con la antigua: funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
 
 Horario: 14:23 y 19:23 de España.
 
 Peligros hechos: el mar, el ascensor, la sartén, la tormenta, el perro. El siguiente (2026-12-31, 14:23), tema nuevo; y ese día a las 19:23, una curiosidad.
-Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). La siguiente de ficción (2027-01-01, 19:23): la cuarta, con el sitio que más pidan en los comentarios, o el cartero que recibe una carta suya con fecha de mañana, salvo que el usuario elija otra.
+Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). `p11` (la isla: el pueblo se va y se dejan a Vera; la isla es el hijo de la tortuga y lleva una casita con la luz encendida). La quinta debe contar quién vive en la casita. Otra idea: el cartero que recibe una carta suya con fecha de mañana.
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
 Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el_crush.mp4` (2026-12-28, id 2sk9Tj-I6J8), `pueblo_07_la_cita.mp4` (2026-12-29, id 6T6Fu6WFz1E).
 2. `pueblo_08_la_tortuga.mp4` (2026-12-30, seguido de la cita). Título: "En mi pueblo está PROHIBIDO saltar 🚫 #shorts". Poner "Historia de ficción" en la descripción.
 3. `curiosidades_03_el_ascensor.mp4` (2026-12-31). Título: "Se para el ascensor y abrir las puertas es un ERROR 🛗 #shorts"
-4. `curiosidades_05_los_dedos.mp4` (2027-01-01). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
-5. `curiosidades_04_la_sarten.mp4` (2027-01-02). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
-6. `curiosidades_06_la_tormenta.mp4` (2027-01-03). Título: "Este árbol es una TRAMPA ⛈️ #shorts"
+4. `curiosidades_05_los_dedos.mp4` (2027-01-01; el 2027-01-02 va `pueblo_09_la_isla.mp4`). Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
+5. `curiosidades_04_la_sarten.mp4` (2027-01-03). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
+6. `curiosidades_06_la_tormenta.mp4` (2027-01-04). Título: "Este árbol es una TRAMPA ⛈️ #shorts"
 (Tras publicarlos en TikTok, añadir el perro y los emús.)
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
