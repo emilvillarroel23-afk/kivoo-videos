@@ -1,0 +1,4 @@
+import json,re
+L=json.loads(re.search(r'LIN=(\[.*?\]),ENV',open('p11/tiempos.js').read()).group(1));g=lambda s,k=0:[l for l in L if l['s']==s][k]['a'];D=lambda s:g(s+1)-g(s);B=lambda s:max(l['b'] for l in L if l['s']==s)
+e=[[.02,"boom"],[.1,"pop"],[.62,"boom"],[1.25,"boom"],[g(0,1)+.35,"pop"],[g(1)+.3,"boom"],[g(1)+D(1)*.6,"boom"],[g(2)+.2,"ding"]]+[[g(2,1)+.1+k*.15,"pop"] for k in range(3)]+[[g(3)+D(3)*.5,"pop"],[g(4)+.2,"ding"],[g(4)+D(4)*.5,"boom"],[g(5)+.3,"pop"],[g(6)+D(6)*.35,"pop"],[g(7)+D(7)*.22,"tic"],[g(7)+D(7)*.24,"ding"],[g(8)+D(8)*.6,"ding"],[B(9),"boom"],[g(10)+.1,"ding"],[g(11),"pop"],[g(12)-.05,"pop"],[g(12)+1.12,"boom"],[g(12)+1.4,"ding"],[g(13)+.1,"boom"],[g(13)+D(13)*.5,"pop"],[g(14)-.05,"boom"],[g(15)+D(15)*.5,"ding"],[g(16)+.2,"tic"],[g(16,1)+.1,"pop"],[g(16,1)+.6,"boom"]]
+json.dump(sorted(e),open('p11/efectos.json','w'))
