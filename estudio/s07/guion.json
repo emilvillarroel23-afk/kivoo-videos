@@ -1,0 +1,10 @@
+[{"s":0,"t":"Este perro corre hacia ti.","p":0.12},{"s":0,"t":"¿Tú saldrías corriendo?","p":0.3},
+{"s":1,"t":"Tienes tres segundos para decidir.","p":0.3},
+{"s":2,"t":"Tu cuñado dice:","p":0.1},{"s":2,"t":"¡Corre, corre!","p":0.3},{"s":2,"t":"¡Eso es un error!","p":0.35},
+{"s":3,"t":"Si corres, despiertas su instinto de perseguir.","p":0.4},
+{"s":4,"t":"Así que, uno: quédate quieto, como un árbol.","p":0.35},
+{"s":5,"t":"Dos: no grites, y no le mires a los ojos.","p":0.35},
+{"s":6,"t":"¿Te tira al suelo? Hazte una bola, y tápate la cabeza y el cuello.","p":0.35},
+{"s":7,"t":"¿Te ha mordido? Agua, jabón, y al médico.","p":0.4},
+{"s":8,"t":"Lo normal es que te huela, se aburra, y se vaya.","p":0.35},
+{"s":9,"t":"Pero tu cuñado sigue corriendo.","p":0.25},{"s":9,"t":"Adivina a quién persigue.","p":1.0}]
