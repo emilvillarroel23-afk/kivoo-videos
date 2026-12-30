@@ -1,0 +1,82 @@
+[
+{
+"s": 0,
+"t": "Este video te va a hacer bostezar.",
+"p": 0.15
+},
+{
+"s": 0,
+"t": "Y no es porque sea aburrido.",
+"p": 0.3
+},
+{
+"s": 1,
+"t": "Bostezar se contagia.",
+"p": 0.2
+},
+{
+"s": 1,
+"t": "Al verlo, y hasta al leerlo.",
+"p": 0.3
+},
+{
+"s": 2,
+"t": "Mírame bien, y aguanta.",
+"p": 2.0
+},
+{
+"s": 3,
+"t": "¿Has aguantado? Pues queda lo peor.",
+"p": 0.35
+},
+{
+"s": 4,
+"t": "Tu cuñado dice:",
+"p": 0.1
+},
+{
+"s": 4,
+"t": "¡Es que te falta oxígeno!",
+"p": 0.4
+},
+{
+"s": 5,
+"t": "Lo probaron, dando oxígeno puro.",
+"p": 0.15
+},
+{
+"s": 5,
+"t": "Y la gente no bostezó menos.",
+"p": 0.4
+},
+{
+"s": 6,
+"t": "¿Y para qué sirve? Nadie lo sabe seguro.",
+"p": 0.2
+},
+{
+"s": 6,
+"t": "Una idea: para enfriarte el cerebro.",
+"p": 0.4
+},
+{
+"s": 7,
+"t": "En un estudio, ningún bebé de un año se contagió.",
+"p": 0.35
+},
+{
+"s": 8,
+"t": "Pero hay perros que sí. ¡Se lo pegas tú!",
+"p": 0.7
+},
+{
+"s": 9,
+"t": "Venga, confiesa.",
+"p": 0.15
+},
+{
+"s": 9,
+"t": "¿Cuántas veces has bostezado ya?",
+"p": 1.5
+}
+]

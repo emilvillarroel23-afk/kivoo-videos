@@ -1,0 +1,77 @@
+[
+{
+"s": 0,
+"t": "Te acaba de picar una medusa.",
+"p": 0.2
+},
+{
+"s": 0,
+"t": "¿Qué haces primero?",
+"p": 0.3
+},
+{
+"s": 1,
+"t": "Elige: ¿ducha, toalla, o agua de mar?",
+"p": 0.6
+},
+{
+"s": 2,
+"t": "Tu cuñado dice:",
+"p": 0.1
+},
+{
+"s": 2,
+"t": "¡Corre, a la ducha!",
+"p": 0.3
+},
+{
+"s": 2,
+"t": "¡Eso es un error!",
+"p": 0.35
+},
+{
+"s": 3,
+"t": "En tu piel quedan aguijones sin disparar.",
+"p": 0.15
+},
+{
+"s": 3,
+"t": "Y el agua dulce puede activarlos.",
+"p": 0.4
+},
+{
+"s": 4,
+"t": "Uno: sal del agua, y avisa al socorrista.",
+"p": 0.35
+},
+{
+"s": 5,
+"t": "Dos: enjuaga con agua de mar, y sin frotar.",
+"p": 0.35
+},
+{
+"s": 6,
+"t": "Tres: quita los restos con unas pinzas.",
+"p": 0.35
+},
+{
+"s": 7,
+"t": "¿Te cuesta respirar? Llama al uno, uno, dos.",
+"p": 0.4
+},
+{
+"s": 8,
+"t": "¿Y lo de la orina? Es un mito, y puede doler más.",
+"p": 0.4
+},
+{
+"s": 9,
+"t": "Y ojo: muerta en la arena, también pica.",
+"p": 0.25
+},
+{
+"s": 9,
+"t": "Adivina quién acaba de coger una.",
+"p": 1.0
+}
+]

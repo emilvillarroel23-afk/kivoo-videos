@@ -36,13 +36,15 @@
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
 - `historia_02_los_emus.mp4` (`r02`), revisado, para el 2026-12-30 a las 19:23 de España. Descripción: "Historia real: soldados con ametralladoras contra unos pájaros 🪶 ¿Quién crees que ganó? 👇 #historiareal #curiosidades #historia #animales #kivoo" Voz 1, la elegida. Publicarlo tal como está: el usuario pidió para este "otra animación más real". No rehacerlo en 3D salvo que lo pida.
+- `curiosidades_08_la_medusa.mp4` (`s08`, con `medusa.js`), revisado, para el 2026-12-31 a las 14:23 de España. Descripción: "Te acaba de picar una medusa 🪼 ¿Ducha, toalla o agua de mar? 👇 #curiosidades #sabiasque #medusa #consejos #kivoo" Consejos comprobados con NHS, Mayo Clinic, Cleveland Clinic y KidsHealth. En YouTube: "Te acaba de picar una medusa 🪼 #shorts"
+- `curiosidades_09_el_bostezo.mp4` (`s09`, con `bostezo.js`), revisado, para el 2026-12-31 a las 19:23 de España. Descripción: "Este video te va a hacer bostezar 🥱 ¿Cuántas veces has bostezado ya? 👇 #curiosidades #sabiasque #bostezo #datoscuriosos #kivoo" Datos: Provine 1987 (oxígeno), Helt 2010 (niños), Joly-Mascheroni 2008 (perros). En YouTube: "Este video te va a hacer bostezar 🥱 #shorts"
 - `pueblo_09_la_isla.mp4` (`p11`), revisado, para el 2027-01-01 a las 19:23 de España. Cuarta de Kivoo y Vera (se entiende sola). Descripción: "Mi pueblo se ha ido andando 🐢 Y nos hemos dejado a Vera 😱 ¿Quién crees que vive en la casita? 👇 (ficción) #enmipueblo #crush #historias #animacion #kivoo" En YouTube, el 2027-01-02, antes de los demás: título "Mi pueblo se ha ido andando… y nos hemos dejado a Vera 😱 #shorts", con "Historia de ficción".
 
 Con la animación nueva: `cocina.js` (cocina, fuego, humo, medidor, pasos) y `bano.js` (mano, agua, baño, bañera). Con la antigua: funciones de dibujo comunes en `estudio/extra.js` (experto del pato, barra que se agota, equis, confeti).
 
 Horario: 14:23 y 19:23 de España.
 
-Peligros hechos: el mar, el ascensor, la sartén, la tormenta, el perro. El siguiente (2026-12-31, 14:23), tema nuevo; y ese día a las 19:23, una curiosidad.
+Peligros hechos: el mar, el ascensor, la sartén, la tormenta, el perro, la medusa. El siguiente (2027-01-01, 14:23), tema nuevo. Curiosidades hechas: los dedos, el bostezo.
 Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). `p11` (la isla: el pueblo se va y se dejan a Vera; la isla es el hijo de la tortuga y lleva una casita con la luz encendida). La quinta debe contar quién vive en la casita. Otra idea: el cartero que recibe una carta suya con fecha de mañana.
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
