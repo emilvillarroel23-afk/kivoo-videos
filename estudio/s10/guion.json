@@ -1,0 +1,82 @@
+[
+{
+"s": 0,
+"t": "Esta noche vas a hacer algo peligroso.",
+"p": 0.12
+},
+{
+"s": 0,
+"t": "Y lo vas a hacer doce veces.",
+"p": 0.35
+},
+{
+"s": 1,
+"t": "Las uvas. Una, cada tres segundos.",
+"p": 0.35
+},
+{
+"s": 2,
+"t": "Tu cuñado dice:",
+"p": 0.1
+},
+{
+"s": 2,
+"t": "¡Yo, de tres en tres!",
+"p": 0.3
+},
+{
+"s": 2,
+"t": "¡Eso es un error!",
+"p": 0.35
+},
+{
+"s": 3,
+"t": "Si hablas o te ríes con la boca llena, la uva puede irse por mal camino.",
+"p": 0.4
+},
+{
+"s": 4,
+"t": "¿Y los peques? Con menos de cinco años, mejor sin uvas.",
+"p": 0.2
+},
+{
+"s": 4,
+"t": "O peladas, sin pepitas, y en cuatro trozos a lo largo.",
+"p": 0.4
+},
+{
+"s": 5,
+"t": "¿Alguien se atraganta? Si tose, que siga tosiendo. No le des golpes.",
+"p": 0.4
+},
+{
+"s": 6,
+"t": "¿No puede toser, ni respirar? Llama al uno, uno, dos.",
+"p": 0.3
+},
+{
+"s": 7,
+"t": "Y dale cinco golpes en la espalda, y cinco apretones en la barriga.",
+"p": 0.2
+},
+{
+"s": 7,
+"t": "Alterna, hasta que salga.",
+"p": 0.4
+},
+{
+"s": 8,
+"t": "¿Y si no te da tiempo a las doce? Tranquilo: nadie las cuenta.",
+"p": 0.35
+},
+{
+"s": 9,
+"t": "Bueno, tu cuñado sí. Lleva veintisiete.",
+"p": 0.3
+},
+{
+"s": 9,
+"t": "¿Tú, cuántas te comes?",
+"p": 1.1
+}
+]
