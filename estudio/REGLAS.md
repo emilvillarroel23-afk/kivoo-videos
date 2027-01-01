@@ -53,6 +53,7 @@ Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el
 7. `curiosidades_07_el_perro.mp4` (2027-01-05). Título: "Este perro corre hacia ti 🐕 #shorts"
 8. `historia_02_los_emus.mp4` (2027-01-06). Título: "Soldados con ametralladoras contra unos pájaros 🪶 #shorts". Poner "Historia real" en la descripción.
 9. `curiosidades_08_la_medusa.mp4` (2027-01-07). Título: "Te acaba de picar una medusa 🪼 #shorts"
+10. `curiosidades_09_el_bostezo.mp4` (2027-01-08). Título: "Este video te va a hacer bostezar 🥱 #shorts"
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
