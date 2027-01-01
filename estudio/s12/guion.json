@@ -1,0 +1,69 @@
+[
+{
+"s": 0,
+"t": "Vas a borrar a tu cuñado.",
+"p": 0.15
+},
+{
+"s": 0,
+"t": "Con tu propio ojo.",
+"p": 0.3
+},
+{
+"s": 1,
+"t": "¿A mí? ¡Eso es imposible!",
+"p": 0.3,
+"v": "cunado"
+},
+{
+"s": 2,
+"t": "Tápate el ojo izquierdo.",
+"p": 0.35
+},
+{
+"s": 2,
+"t": "Y mira solo la cruz.",
+"p": 0.4
+},
+{
+"s": 3,
+"t": "Acerca el móvil a tu cara, muy despacio.",
+"p": 0.15
+},
+{
+"s": 3,
+"t": "No dejes de mirar la cruz.",
+"p": 5.0
+},
+{
+"s": 4,
+"t": "¿Ya no está? Pues sigue ahí.",
+"p": 0.35
+},
+{
+"s": 5,
+"t": "Tu ojo tiene un punto ciego.",
+"p": 0.15
+},
+{
+"s": 5,
+"t": "Por ahí sale el nervio, y no ve nada.",
+"p": 0.35
+},
+{
+"s": 6,
+"t": "Pero tu cerebro rellena el hueco. ¡Se lo inventa!",
+"p": 0.4
+},
+{
+"s": 7,
+"t": "¡Eh! ¿Dónde estoy?",
+"p": 0.3,
+"v": "cunado"
+},
+{
+"s": 8,
+"t": "¿Te ha salido? ¿Sí, o no?",
+"p": 1.0
+}
+]
