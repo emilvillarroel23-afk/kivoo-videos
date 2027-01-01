@@ -10,6 +10,7 @@
 - **Voz definitiva: la natural 3, con pocas pausas (la eligió el 2026-12-27).** La inventó Qwen3-TTS desde una descripción; no es de nadie. Muestra en `voz_kivoo/`. Cómo: `preparar_natural.sh` (si falta `natural/`), luego `natural/env/bin/python voz_natural.py DIR 0 2` y `... 1 2` a la vez (unos 5 min por minuto de voz), `./ve/bin/python monta_voz.py DIR`, `efectos.py` y `mezcla.py`. En `voz.json`: `"pausas":0.5,"tope":0.17`. Las voces antiguas le sonaban a robot. No clonar voces de otras personas ni de otros videos.
 - **DOS KIVOOS (lo aclaró el 2026-12-27, manda sobre todo lo demás):** en los videos de CURIOSIDADES (incluidos peligros y consejos, archivos `curiosidades_*`) Kivoo sigue siendo la BOMBILLA, con la animación de `s05` y su voz de siempre. El Kivoo humano en 3D de bloques es solo para las historias ("En mi pueblo", ficción, historias reales). No rehacer en 3D las curiosidades.
 - **Voz natural también para la bombilla (lo pidió el 2027-01-01: "suena a robot"; manda sobre "Voz elegida: la 1"):** curiosidades y peligros con la voz de `voz_kivoo/` (`voz_natural.py`, `monta_voz.py`), y `voz.json` como en `s09` (`"pausas":0.8`). No usar más kokoro. Hecho ya en los dedos, la sartén, la tormenta, el perro, la medusa y el bostezo (los MP4 de YouTube ya llevan la voz nueva). Los emús se quedan como están. Ideas que se le han propuesto para mejorar: curiosidades de 20-25 s, el cuñado con voz propia y finales de elegir entre dos cosas.
+- **El cuñado tiene voz propia desde `s11` (propuesta de Claude; si al usuario no le gusta, cambiarla):** `"v":"cunado"` en el guion, voz de `voz_cunado/` (grave, unos 150 Hz, inventada). Curiosidades más cortas (unos 25 s) y final para elegir o comentar.
 - **Peinados (última decisión, 2026-12-27):** todos con pelo liso y ordenado (`ordenado`), también Kivoo: AMARILLO normal, sin despeinar, con la interrogación roja. Descartados el rubio de mechones (parecía paja) y la melena azul (`melena`).
 - **YouTube (lo pidió el 2026-12-27):** canal kivoo215. Subir también allí los videos que salen en TikTok, menos `video_01_tierra_frena`. Antes de subir, mirar el historial para no repetir.
 - **Movimiento como en el video de @frabyespanol:** los personajes caminan (`paso`), gesticulan al hablar, y la cámara gira despacio y cambia de plano a mitad de frase (bloque de cámara al final de `draw` en `p08/escenas.js`). Comprobar que Kivoo no se salga del plano.
@@ -44,6 +45,8 @@ Horario: 14:23 y 19:23 de España.
 Peligros hechos: el mar, el ascensor, la sartén, la tormenta, el perro, la medusa, las uvas. El siguiente (2027-01-02, 14:23), tema nuevo. Curiosidades hechas: los dedos, el bostezo.
 Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). `p11` (la isla: el pueblo se va y se dejan a Vera; la isla es el hijo de la tortuga y lleva una casita con la luz encendida). La quinta debe contar quién vive en la casita. Otra idea: el cartero que recibe una carta suya con fecha de mañana.
 
+- `curiosidades_11_el_gas.mp4` (`s11`, con `gas.js`), revisado, para el 2027-01-02 a las 14:23 de España. Descripción: "Tu casa huele a gas 💨 ¿Qué ha hecho mal tu cuñado al final? 👇 #curiosidades #sabiasque #gas #consejos #kivoo" En YouTube: "Tu casa huele a gas. NO hagas esto 💨 #shorts". Datos: Maldita, Repsol, Naturgy. El consejo del ascensor y el timbre no está confirmado: no ponerlo.
+- `curiosidades_12_el_punto_ciego.mp4` (`s12`), revisado, para el 2027-01-02 a las 19:23 de España. Descripción: "Vas a borrar a tu cuñado con tu propio ojo 👁️ ¿Te ha salido: sí o no? 👇 #curiosidades #sabiasque #ilusionoptica #retoviral #kivoo" En YouTube: "Vas a borrar a tu cuñado con tu propio ojo 👁️ #shorts". Datos: Exploratorium (punto ciego).
 - Si la subida a TikTok da "timed out", esperar 3 minutos y mirar el historial: suele haberse publicado (pasó el 2027-01-01).
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
@@ -56,6 +59,7 @@ Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el
 8. `historia_02_los_emus.mp4` (2027-01-06). Título: "Soldados con ametralladoras contra unos pájaros 🪶 #shorts". Poner "Historia real" en la descripción.
 9. `curiosidades_08_la_medusa.mp4` (2027-01-07). Título: "Te acaba de picar una medusa 🪼 #shorts"
 10. `curiosidades_09_el_bostezo.mp4` (2027-01-08). Título: "Este video te va a hacer bostezar 🥱 #shorts"
+11. Después: `curiosidades_11_el_gas.mp4` (2027-01-09) y `curiosidades_12_el_punto_ciego.mp4` (2027-01-10), con los títulos de su línea.
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
