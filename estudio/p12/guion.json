@@ -1,0 +1,103 @@
+[
+{
+"s": 0,
+"t": "Nunca llames a esta puerta.",
+"p": 0.25
+},
+{
+"s": 0,
+"t": "Yo llamé. Y me abrí yo.",
+"p": 0.5
+},
+{
+"s": 1,
+"t": "Estábamos en una isla que anda, en medio del mar.",
+"p": 0.3
+},
+{
+"s": 1,
+"t": "Y encima, había una casita.",
+"p": 0.4
+},
+{
+"s": 2,
+"t": "El panadero dice que ahí vive una bruja.",
+"p": 0.3
+},
+{
+"s": 2,
+"t": "El gato, que vive un atún.",
+"p": 0.35
+},
+{
+"s": 3,
+"t": "¡Ahí no vive nadie! ¡Lo he decidido yo!",
+"p": 0.4,
+"v": "alcalde"
+},
+{
+"s": 4,
+"t": "Pero la luz estaba encendida.",
+"p": 0.5
+},
+{
+"s": 5,
+"t": "Llama tú. Yo te miro desde aquí.",
+"p": 0.4,
+"v": "vera"
+},
+{
+"s": 6,
+"t": "Toc. Toc. Toc.",
+"p": 0.6
+},
+{
+"s": 7,
+"t": "Salió un abuelo. Con mi sudadera.",
+"p": 0.3
+},
+{
+"s": 7,
+"t": "Y con mi interrogación.",
+"p": 0.5
+},
+{
+"s": 8,
+"t": "Hola, Kivoo. ¡Qué pelo más bonito tenía!",
+"p": 0.5,
+"v": "abuelo"
+},
+{
+"s": 9,
+"t": "Era yo. Con cien años.",
+"p": 0.5
+},
+{
+"s": 10,
+"t": "Pasad, pasad. Hoy era el día. He hecho sopa.",
+"p": 0.5,
+"v": "abuelo"
+},
+{
+"s": 11,
+"t": "¿Y yo? ¿Dónde estoy yo?",
+"p": 0.6,
+"v": "vera"
+},
+{
+"s": 12,
+"t": "El abuelo dejó de sonreír.",
+"p": 0.6
+},
+{
+"s": 13,
+"t": "Vera... Mañana no bajes a por flores.",
+"p": 0.7,
+"v": "abuelo"
+},
+{
+"s": 14,
+"t": "¿Qué pasa mañana?",
+"p": 1.0
+}
+]
