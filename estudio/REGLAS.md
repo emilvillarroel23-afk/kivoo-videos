@@ -34,7 +34,7 @@
 
 **Datos ya usados:** pulpo y sus tres corazones; Muralla China desde la Luna (mentira); plátano baya y fresa no; Cleopatra y la Gran Pirámide; Venus gira más lento que rodea el Sol (sin responder en el video: es verdad, 243 días frente a 225). Corriente de resaca (`c02`).
 
-**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23), `pueblo_07_la_cita.mp4` (2026-12-28, 19:23), `curiosidades_06_la_tormenta.mp4` (2026-12-29, 14:23), `pueblo_08_la_tortuga.mp4` (2026-12-29, 19:23), `curiosidades_07_el_perro.mp4` (2026-12-30, 14:23), `historia_02_los_emus.mp4` (2026-12-30, 19:23), `curiosidades_08_la_medusa.mp4` (2026-12-31, 14:23), `curiosidades_10_las_uvas.mp4` (2026-12-31, 19:23; en YouTube, solo en Nochevieja), `curiosidades_09_el_bostezo.mp4` (2027-01-01, 14:23), `pueblo_09_la_isla.mp4` (2027-01-01, 19:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
+**Publicados:** `curiosidades_02_el_mar.mp4` y `curiosidades_03_el_ascensor.mp4` (2026-12-26), `curiosidades_05_los_dedos.mp4` (2026-12-27, 14:23), `pueblo_06_el_crush.mp4` (2026-12-27, 19:23), `curiosidades_04_la_sarten.mp4` (2026-12-28, 14:23), `pueblo_07_la_cita.mp4` (2026-12-28, 19:23), `curiosidades_06_la_tormenta.mp4` (2026-12-29, 14:23), `pueblo_08_la_tortuga.mp4` (2026-12-29, 19:23), `curiosidades_07_el_perro.mp4` (2026-12-30, 14:23), `historia_02_los_emus.mp4` (2026-12-30, 19:23), `curiosidades_08_la_medusa.mp4` (2026-12-31, 14:23), `curiosidades_10_las_uvas.mp4` (2026-12-31, 19:23; en YouTube, solo en Nochevieja), `curiosidades_09_el_bostezo.mp4` (2027-01-01, 14:23), `pueblo_09_la_isla.mp4` (2027-01-01, 19:23), `curiosidades_11_el_gas.mp4` (2027-01-02, 14:23). Le encantó: seguir este formato. No publicar `c01` (¿Verdad o mentira?): nunca lo aprobó.
 
 **En cola (si hay uno aquí, la tarea publica este en vez de hacer otro, y luego lo pasa a Publicados):**
 
@@ -45,21 +45,20 @@ Horario: 14:23 y 19:23 de España.
 Peligros hechos: el mar, el ascensor, la sartén, la tormenta, el perro, la medusa, las uvas. El siguiente (2027-01-02, 14:23), tema nuevo. Curiosidades hechas: los dedos, el bostezo.
 Historias hechas: emús de 1932 (`r02`). Kivoo y Vera: `p08` (la luz) y `p09` (la cita: flotan enamorados y al final ven "algo que en el pueblo nadie sabe", una luz verde; era el ojo de una tortuga gigante) y `p10` (la tortuga: el pueblo está encima; se despierta por un salto y pregunta adónde ir). `p11` (la isla: el pueblo se va y se dejan a Vera; la isla es el hijo de la tortuga y lleva una casita con la luz encendida). La quinta debe contar quién vive en la casita. Otra idea: el cartero que recibe una carta suya con fecha de mañana.
 
-- `curiosidades_11_el_gas.mp4` (`s11`, con `gas.js`), revisado, para el 2027-01-02 a las 14:23 de España. Descripción: "Tu casa huele a gas 💨 ¿Qué ha hecho mal tu cuñado al final? 👇 #curiosidades #sabiasque #gas #consejos #kivoo" En YouTube: "Tu casa huele a gas. NO hagas esto 💨 #shorts". Datos: Maldita, Repsol, Naturgy. El consejo del ascensor y el timbre no está confirmado: no ponerlo.
 - `curiosidades_12_el_punto_ciego.mp4` (`s12`), revisado, para el 2027-01-02 a las 19:23 de España. Descripción: "Vas a borrar a tu cuñado con tu propio ojo 👁️ ¿Te ha salido: sí o no? 👇 #curiosidades #sabiasque #ilusionoptica #retoviral #kivoo" En YouTube: "Vas a borrar a tu cuñado con tu propio ojo 👁️ #shorts". Datos: Exploratorium (punto ciego).
 - Si la subida a TikTok da "timed out", esperar 3 minutos y mirar el historial: suele haberse publicado (pasó el 2027-01-01).
 
 ## Cola de YouTube (canal kivoo215, 1 subida al día con el plan gratis)
 Subido: `curiosidades_02_el_mar.mp4` (2026-12-27, id WNtt3kDvNsA), `pueblo_06_el_crush.mp4` (2026-12-28, id 2sk9Tj-I6J8), `pueblo_07_la_cita.mp4` (2026-12-29, id 6T6Fu6WFz1E), `pueblo_08_la_tortuga.mp4` (2026-12-30, id nmNfTG9I1uI), `curiosidades_03_el_ascensor.mp4` (2026-12-31, id Tut0HLEfmUY).
 4. (SUBIDO el 2027-01-01, s7iiMeSGfgs; el 2027-01-02 va `pueblo_09_la_isla.mp4`) `curiosidades_05_los_dedos.mp4`. Título: "Tu cuerpo te arruga los dedos A PROPÓSITO 🖐️💧 #shorts"
-4b. `pueblo_09_la_isla.mp4` (2027-01-02). Título: "Mi pueblo se ha ido andando… y nos hemos dejado a Vera 😱 #shorts". Descripción con "Historia de ficción."
+4b. (SUBIDO el 2027-01-02, hxOq6wjCD44) `pueblo_09_la_isla.mp4`. Título: "Mi pueblo se ha ido andando… y nos hemos dejado a Vera 😱 #shorts". Descripción con "Historia de ficción."
 5. `curiosidades_04_la_sarten.mp4` (2027-01-03). Título: "Tu cuñado está a punto de quemarte la cocina 🔥 #shorts"
 6. `curiosidades_06_la_tormenta.mp4` (2027-01-04). Título: "Este árbol es una TRAMPA ⛈️ #shorts"
 7. `curiosidades_07_el_perro.mp4` (2027-01-05). Título: "Este perro corre hacia ti 🐕 #shorts"
 8. `historia_02_los_emus.mp4` (2027-01-06). Título: "Soldados con ametralladoras contra unos pájaros 🪶 #shorts". Poner "Historia real" en la descripción.
 9. `curiosidades_08_la_medusa.mp4` (2027-01-07). Título: "Te acaba de picar una medusa 🪼 #shorts"
 10. `curiosidades_09_el_bostezo.mp4` (2027-01-08). Título: "Este video te va a hacer bostezar 🥱 #shorts"
-11. Después: `curiosidades_11_el_gas.mp4` (2027-01-09) y `curiosidades_12_el_punto_ciego.mp4` (2027-01-10), con los títulos de su línea.
+11. Después: `curiosidades_11_el_gas.mp4` (2027-01-09) y `curiosidades_12_el_punto_ciego.mp4` (2027-01-10). Títulos: "Tu casa huele a gas. NO hagas esto 💨 #shorts" y "Vas a borrar a tu cuñado con tu propio ojo 👁️ #shorts".
 Después, los que vayan saliendo en TikTok, en orden. Nunca `video_01_tierra_frena`.
 
 ## Instagram (lo pidió el 2026-12-27)
